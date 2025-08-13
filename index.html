@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stacknest - One Nest. Infinite Stacks.</title>
+    <meta name="description" content="Discover our ecosystem of innovative apps — starting with our flagship, forever-free tool.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Stacknest</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#apps" class="nav-link">Apps</a>
+                <a href="#ecosystem" class="nav-link">Ecosystem</a>
+                <a href="#join" class="nav-link cta-link">Join the Nest</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">One Nest. <span class="accent">Infinite Stacks.</span></h1>
+                <p class="hero-subtitle">Discover our ecosystem of innovative apps — starting with our flagship, forever-free tool.</p>
+                <button class="cta-button" onclick="scrollToSection('join')">
+                    Join the Nest
+                    <img src="assets/icons/chevron-right.svg" alt="Arrow" class="button-icon">
+                </button>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Stacknest Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>About Stacknest</h2>
+                <p>Welcome to the curated home for Silicode's growing ecosystem of innovative applications. We're building a community-driven platform where cutting-edge tools meet intuitive design, making powerful technology accessible to everyone.</p>
+                <div class="powered-by">
+                    <span>Powered by</span>
+                    <img src="assets/icons/silicode-logo.svg" alt="Silicode" class="silicode-logo">
+                    <strong>Silicode</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Apps Section -->
+    <section class="featured-apps" id="apps">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Apps</h2>
+                <p>Explore our carefully crafted applications designed to enhance your workflow</p>
+            </div>
+            <div class="apps-grid">
+                <div class="app-card" data-link="https://2peek.stacknest.org">
+                    <div class="app-icon">
+                        <img src="assets/icons/app1-icon.svg" alt="2Peek App">
+                    </div>
+                    <h3>2Peek</h3>
+                    <p>Our flagship forever-free tool for quick file previews and instant insights. Preview any file format with lightning speed.</p>
+                    <div class="app-badge">Forever Free</div>
+                </div>
+                <div class="app-card" data-link="https://stackflow.stacknest.org">
+                    <div class="app-icon">
+                        <img src="assets/icons/app2-icon.svg" alt="StackFlow App">
+                    </div>
+                    <h3>StackFlow</h3>
+                    <p>Streamline your development workflow with intelligent task management and automated code organization.</p>
+                    <div class="app-badge">Coming Soon</div>
+                </div>
+                <div class="app-card" data-link="https://nestanalytics.stacknest.org">
+                    <div class="app-icon">
+                        <img src="assets/icons/app3-icon.svg" alt="NestAnalytics App">
+                    </div>
+                    <h3>NestAnalytics</h3>
+                    <p>Powerful data visualization and analytics platform designed for modern teams and data-driven decisions.</p>
+                    <div class="app-badge">Beta</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ecosystem Vision Section -->
+    <section class="ecosystem" id="ecosystem">
+        <div class="container">
+            <div class="ecosystem-content">
+                <div class="ecosystem-text">
+                    <h2>The Ecosystem Vision</h2>
+                    <p>Stacknest is more than just a collection of apps — it's a thriving ecosystem where innovation meets accessibility. Each application is carefully vetted, thoughtfully designed, and seamlessly integrated.</p>
+                    
+                    <div class="vision-points">
+                        <div class="vision-point">
+                            <div class="point-number">01</div>
+                            <div class="point-content">
+                                <h4>Curated Quality</h4>
+                                <p>Every app undergoes rigorous testing and quality assurance before joining our ecosystem.</p>
+                            </div>
+                        </div>
+                        <div class="vision-point">
+                            <div class="point-number">02</div>
+                            <div class="point-content">
+                                <h4>Forever Free Flagship</h4>
+                                <p>Our flagship tool 2Peek remains free forever, demonstrating our commitment to accessible technology.</p>
+                            </div>
+                        </div>
+                        <div class="vision-point">
+                            <div class="point-number">03</div>
+                            <div class="point-content">
+                                <h4>Early Adopter Benefits</h4>
+                                <p>Be first to try new applications, provide feedback, and shape the future of our ecosystem.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ecosystem-visual">
+                    <img src="https://pixabay.com/get/gfe2aeed9154e347842981cbec03bd6e6fedac82bcd7ebd2e81314ae520c9513b7d1df7d137fb641acec93921763264c5183c05cf65a1af76382996d3d805733e_1280.jpg" alt="Tech Startup Workspace" class="ecosystem-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join the Nest Section -->
+    <section class="join-nest" id="join">
+        <div class="container">
+            <div class="join-content">
+                <h2>Join the Nest</h2>
+                <p>Be the first to know about new apps, updates, and exclusive early access opportunities.</p>
+                
+                <form class="email-form" id="email-form">
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="submit-button">
+                            Subscribe
+                            <img src="assets/icons/chevron-right.svg" alt="Arrow" class="button-icon">
+                        </button>
+                    </div>
+                    <p class="form-note">No spam. Just great tools.</p>
+                </form>
+                
+                <div class="success-message" id="success-message">
+                    <p>🎉 Welcome to the nest! Check your email for confirmation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Stacknest</h3>
+                    <p>One Nest. Infinite Stacks.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Company</h4>
+                        <a href="#about">About</a>
+                        <a href="https://silicode.com" target="_blank">Silicode</a>
+                        <a href="mailto:hello@stacknest.org">Contact</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Apps</h4>
+                        <a href="https://2peek.stacknest.org">2Peek</a>
+                        <a href="https://stackflow.stacknest.org">StackFlow</a>
+                        <a href="https://nestanalytics.stacknest.org">NestAnalytics</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Community</h4>
+                        <a href="https://twitter.com/stacknest" target="_blank">Twitter</a>
+                        <a href="https://github.com/stacknest" target="_blank">GitHub</a>
+                        <a href="https://linkedin.com/company/stacknest" target="_blank">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Stacknest. All rights reserved. Powered by Silicode.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
