@@ -25,7 +25,7 @@ function scrollToSection(sectionId) {
 }
 
 // App card click handlers
-document.querySelectorAll('.app-card').forEach(card => {
+document.querySelectorAll('.app-card, .showcase-card').forEach(card => {
     card.addEventListener('click', () => {
         const link = card.dataset.link;
         if (link) {
